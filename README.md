@@ -1,10 +1,11 @@
 # 👋😄  Hi, I'm Julio  
 🖥️ **Backend Developer (Student)** | 🚀 **Tech Enthusiast** | 🎨 **Learning Design**
 
+🌱 Portfolio: [juliovzq.cv](https://juliovzq.cv/)  
+
 <!-- 🔭 I’m currently working on **[Project Name]**  
 🌱 I’m currently learning **[Tech Stack]**  
 📫 How to reach me: [your.email@example.com]  
-🚀 Check out my portfolio: [your-portfolio.com]  
 -->
 ## 🚀 Tech Stack  
 - ⚙️ Backend: Java, Python, PHP | POO, MVC, APIs & Servicios Web, Diagramas UML
